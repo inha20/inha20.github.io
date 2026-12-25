@@ -4,5 +4,5 @@ window.PAY_CONFIG = {
   // 카카오페이 '송금코드' 링크 (https://qr.kakaopay.com/ 로 시작하는 주소)
   kakaoLink: 'https://qr.kakaopay.com/Ej73ByWbf',
   // 페이앱 판매자 아이디 (페이앱에 가입할 때 만든 아이디)
-  payappUserId: ''
+  payappUserId: 'inha20'
 };
